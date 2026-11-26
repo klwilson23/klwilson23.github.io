@@ -24,9 +24,9 @@
   title: "Groundfish with diverse life histories increase in size and abundance with proximity to spatial protections"
   authors: "**Wilson KL**, Frid A, Anderson SC"
   journal: "Ecology Letters (in review)"
-  topics: [groundfish]
-  # doi:
-  # pdf: ../files/papers/wilson-2026-groundfish-spatial-protections.pdf
+  topics: [groundfish, policy]
+  doi: 10.1111/ele.70486
+  pdf: ../files/papers/rockfish-rca-wilson.pdf
 
 - year: 2026
   title: "Recruitment as an emergent property of ecological and evolutionary processes: implications for compensation and harvest management of fish"
@@ -49,7 +49,7 @@
   authors: "Price MHH, Adams MS, Braun DC, Cleveland MC, Connors K, Dennert AM, Hill A, Holt CA, Hunt BPV, Hwang J, Irvine JR, Knox G, Lerner JE, MacDuffee M, McLaskey AK, Peacock SJ, Pestal G, Porter M, Rosenberger A, Sainsbury NC, Saunders M, Sloat MR, Whitney CK, **Wilson KL**, Wong J, Wor C, Yehle K, Connors BM"
   journal: "Canadian Journal of Fisheries and Aquatic Sciences (accepted)"
   topics: [salmon, people]
-  doi: https://doi.org/10.1139/cjfas-2026-0272
+  doi: 10.1139/cjfas-2026-0272
   pdf: ../files/papers/wild-salmon-policy-reflections-price.pdf
 
 - year: 2026
@@ -66,7 +66,7 @@
   authors: "Ban NC, **Watkins HV**, Forrest RE, Frid A, Holt CA, Hall SJ, Service CN, Ramirez L, Curtis DL, **Wilson KL**, Ignace L, Reid AJ, Moffat K, Neasloss MR, burton nm"
   journal: "Current Opinion in Environmental Sustainability 81: 101644"
   topics: [people]
-  doi: https://doi.org/10.1016/j.cosust.2026.101644
+  doi: 10.1016/j.cosust.2026.101644
   pdf: ../files/papers/weaving-knowledge-decision-making-ban.pdf
 
 # ============================ 2025 ============================
@@ -76,7 +76,7 @@
   authors: "Grimm J, Jarvis-Cross M, Bailey M, Ban NC, Bartlett M, Cadman R, Cannon SE, Cookie SJ, Cyr K, Dubos V, Duncan A, Gazing Wolf J, Harrison HL, Iyer A, Kirkwood AE, Lingrui Meng R, Moore N, Morphet ME, Sainsbury NC, Semeniuk CAD, Sherwood L, Deondre Smiles N, Smith E, Timmer B, Vanderhoop CA, **Wilson KL**, Bateman A, Krkosek M"
   journal: "Trends in Ecology and Evolution 41: 6–9"
   topics: [people]
-  doi: https://doi.org/10.1016/j.tree.2025.10.012
+  doi: 10.1016/j.tree.2025.10.012
   pdf: ../files/papers/indigenous-knowledge-academic-grimm.pdf
 
 - year: 2025
@@ -85,7 +85,7 @@
   journal: "Fish and Fisheries 26: 1213–1228"
   topics: [salmon, people]
   open_access: true
-  doi: https://doi.org/10.1111/faf.70027
+  doi: 10.1111/faf.70027
   pdf: ../files/papers/sos-salmon-watersheds-moore.pdf
 
 - year: 2025
@@ -94,7 +94,7 @@
   journal: "Canadian Journal of Fisheries and Aquatic Sciences 82: 1–18"
   topics: [salmon, people]
   open_access: true
-  doi: https://doi.org/10.1139/cjfas-2025-0023
+  doi: 10.1139/cjfas-2025-0023
   pdf: ../files/papers/ncc-coho-risk-assessment-wilson.pdf
 
 - year: 2025
@@ -103,7 +103,7 @@
   journal: "FACETS 10: 1–25"
   open_access: true
   topics: [salmon, people]
-  doi: https://doi.org/10.1139/facets-2024-0348
+  doi: 10.1139/facets-2024-0348
   pdf: ../files/papers/cumulate-effects-ulaski.pdf
 
 - year: 2025
@@ -111,7 +111,7 @@
   authors: "Post JR, **Wilson KL**, Johnston FD, Sass GG, Askey PA, Ward HGM, Allen MS"
   journal: "Book chapter in Understanding Recreational Fishers: Disciplinary and Interdisciplinary Approaches for Fisheries Management"
   topics: [freshwater, people, theory]
-  doi: https://doi.org/10.1007/978-3-031-99739-6_4
+  doi: 10.1007/978-3-031-99739-6_4
   pdf: ../files/papers/understanding-recreational-fishers-book-post.pdf
 
 # ============================ 2024 ============================
@@ -121,7 +121,7 @@
   authors: "Stewart ND, **Wilson KL**, Hanke A"
   journal: "Fisheries Research 278: 107102"
   topics: [theory, methods]
-  doi: https://doi.org/10.1016/j.fishres.2024.107102
+  doi: 10.1016/j.fishres.2024.107102
   pdf: ../files/papers/atlantic-bluefin-growth-stewart.pdf
 
 # ============================ 2023 ============================
@@ -132,7 +132,7 @@
   journal: "Fish and Fisheries 24: 940–958"
   topics: [people, groundfish]
   open_access: true
-  doi: https://doi.org/10.1111/faf.12778
+  doi: 10.1111/faf.12778
   pdf: ../files/papers/reimagining-precautionary-approach-frid.pdf
 
 - year: 2023
@@ -141,7 +141,7 @@
   journal: "Ecological Applications 33: e2898"
   topics: [theory, salmon]
   open_access: true
-  doi: https://doi.org/10.1002/eap.2898
+  doi: 10.1002/eap.2898
   pdf: ../files/papers/metapopulation-spatial-recoveries-wilson.pdf
 
 # ============================ 2022 ============================
@@ -151,7 +151,7 @@
   authors: "Rosenfeld JR, Gonzalez P, Jarvis L, Enders E, Bayly M, Paul AJ, MacPherson L, Moore JW, Sullivan M, Ulaski M, **Wilson KL**"
   journal: "Trends in Ecology and Evolution 37: 1032–1035"
   topics: [theory]
-  doi: https://doi.org/10.1016/j.tree.2022.09.010
+  doi: 10.1016/j.tree.2022.09.010
   pdf: ../files/papers/stressor-response-context-dependence-rosenfeld.pdf
 
 - year: 2022
@@ -159,7 +159,7 @@
   authors: "Atlas WI, **Wilson KL**, Whitney CK, Moody JE, Service CN, Reid M, Sloat MR"
   journal: "Canadian Journal of Fisheries and Aquatic Sciences 79: 2072–2086"
   topics: [salmon]
-  doi: https://doi.org/10.1139/cjfas-2022-0013
+  doi: 10.1139/cjfas-2022-0013
   pdf: ../files/papers/central-coast-chum-atlas.pdf
 
 - year: 2022
@@ -167,7 +167,7 @@
   authors: "Kaemingk MA, Arlinghaus R, Birdsong MH, Chizinski CJ, Lyach R, **Wilson KL**, Pope KL"
   journal: "Fisheries Research 254: 106388"
   topics: [freshwater, people]
-  doi: https://doi.org/10.1016/j.fishres.2022.106388
+  doi: 10.1016/j.fishres.2022.106388
   pdf: ../files/papers/resource-use-waterbody-size-kaemingk.pdf
 
 - year: 2022
@@ -175,7 +175,7 @@
   authors: "Bailey CJ, **Wilson KL**, More O'Ferrall M, Moore JW"
   journal: "Canadian Journal of Fisheries and Aquatic Sciences 79: 1780–1797"
   topics: [theory, methods]
-  doi: https://doi.org/10.1139/cjfas-2021-0270
+  doi: 10.1139/cjfas-2021-0270
   pdf: ../files/papers/scale-length-bias-correction-bailey.pdf
 
 - year: 2022
@@ -184,7 +184,7 @@
   journal: "Global Change Biology 28: 72–85"
   topics: [salmon, freshwater]
   open_access: true
-  doi: https://doi.org/10.1111/gcb.15895
+  doi: 10.1111/gcb.15895
   pdf: ../files/papers/marine-freshwater-salmon-changes-wilson.pdf
 
 # ============================ 2021 ============================
@@ -195,7 +195,7 @@
   journal: "Scientific Reports 11: 21944"
   open_access: true
   topics: [groundfish]
-  doi: https://doi.org/10.1038/s41598-021-00791-9
+  doi: 10.1038/s41598-021-00791-9
   pdf: ../files/papers/central-coast-hotspots-frid.pdf
 
 - year: 2021
@@ -203,7 +203,7 @@
   authors: "Post JR, Ward HGM, **Wilson KL**, Sterling GL, Cantin A, Taylor EB"
   journal: "Conservation Biology 36: e13783"
   topics: [freshwater, theory, methods]
-  doi: https://doi.org/10.1111/cobi.13783
+  doi: 10.1111/cobi.13783
   pdf: ../files/papers/Bayesian-status-Athabasca-rainbows-post.pdf
 
 - year: 2021
@@ -211,7 +211,7 @@
   authors: "Wilson SM, Buehrens T, Fisher J, **Wilson KL**, Moore JW"
   journal: "Progress in Oceanography 193: 102533"
   topics: [salmon]
-  doi: https://doi.org/10.1016/j.pocean.2021.102533
+  doi: 10.1016/j.pocean.2021.102533
   pdf: ../files/papers/phenological-mismatch-steelhead-wilson.pdf
 
 - year: 2021
@@ -220,7 +220,7 @@
   journal: "FACETS 6: 592–613"
   open_access: true
   topics: [salmon, people]
-  doi: https://doi.org/10.1139/facets-2020-0080
+  doi: 10.1139/facets-2020-0080
   pdf: ../files/papers/barriers-access-mixed-stock-fisheries-steel.pdf
 
 - year: 2021
@@ -228,7 +228,7 @@
   authors: "Price MHH, Moore JW, Connors BM, **Wilson KL**, Reynolds JD"
   journal: "Journal of Applied Ecology 58: 1477–1486"
   topics: [salmon, theory]
-  doi: https://doi.org/10.1111/1365-2664.13835
+  doi: 10.1111/1365-2664.13835
   pdf: ../files/papers/portfolio-simplification-sockeye-price.pdf
 
 # ============================ 2020 ============================
@@ -238,7 +238,7 @@
   authors: "**Wilson KL**, Foos A, Barker O, Farineau A, De Gisi J, Post JR"
   journal: "Journal of Applied Ecology 57: 206–218"
   topics: [freshwater, people]
-  doi: https://doi.org/10.1111/1365-2664.13563
+  doi: 10.1111/1365-2664.13563
   pdf: ../files/papers/lake-trout-site-choice-wilson.pdf
 
 # ============================ 2019 ============================
@@ -248,7 +248,7 @@
   authors: "**Wilson KL**, De Gisi J, Cahill CL, Barker OE, Post JR"
   journal: "Journal of Animal Ecology 88: 717–733"
   topics: [freshwater, theory]
-  doi: https://doi.org/10.1111/1365-2656.12965
+  doi: 10.1111/1365-2656.12965
   pdf: ../files/papers/lake-trout-life-history-wilson.pdf
 
 - year: 2019
@@ -256,7 +256,7 @@
   authors: "Hashiguti DT, Soares BE, **Wilson KL**, Raiol RDO, Montag LFA"
   journal: "Ecology of Freshwater Fish 28: 266–273"
   topics: [freshwater, methods]
-  doi: https://doi.org/10.1111/eff.12451
+  doi: 10.1111/eff.12451
   pdf: ../files/papers/comparing-maturity-methods-hashiguti.pdf
 
 - year: 2019
@@ -264,7 +264,7 @@
   authors: "Carruthers TR, Dabrowska K, Haider W, Parkinson E, Varkey D, Ward HGM, McAllister MK, Godin T, Van Poorten B, Askey P, **Wilson KL**, Hunt L, Clarke A, Newton E, Walters CJ, Post JR"
   journal: "Canadian Journal of Fisheries and Aquatic Sciences 76: 970–988"
   topics: [freshwater, people, theory]
-  doi: https://doi.org/10.1139/cjfas-2018-0168
+  doi: 10.1139/cjfas-2018-0168
   pdf: ../files/papers/bc-rainbow-trout-landscape-carruthers.pdf
 
 - year: 2019
@@ -272,7 +272,7 @@
   authors: "Brownscombe JW, Hyder K, Potts W, **Wilson KL**, Pope KL, Danylchuk AJ, Cooke SJ, Clarke A, Arlinghaus R, Post JR"
   journal: "Fisheries Research 211: 247–255"
   topics: [people, freshwater]
-  doi: https://doi.org/10.1016/j.fishres.2018.10.019
+  doi: 10.1016/j.fishres.2018.10.019
   pdf: ../files/papers/future-of-recreational-fisheries-brownscombe.pdf
 
 # ============================ 2018 ============================
@@ -282,7 +282,7 @@
   authors: "Cahill CL, Mogensen S, **Wilson KL**, Cantin A, Paul A, Sinnatamby RN, Christensen P, Reilly J, Winkel L, Farineau A, Post JR"
   journal: "Canadian Journal of Fisheries and Aquatic Sciences 75: 1357–1368"
   topics: [freshwater, people]
-  doi: https://doi.org/10.1139/cjfas-2018-0086
+  doi: 10.1139/cjfas-2018-0086
   pdf: ../files/papers/multiple-challenges-inland-fishery-cahill.pdf
 
 - year: 2018
@@ -290,7 +290,7 @@
   authors: "**Wilson KL**, Honsey A, Moe B, Venturelli P"
   journal: "Methods in Ecology and Evolution 9: 822–833"
   topics: [theory, methods]
-  doi: https://doi.org/10.1111/2041-210X.12931
+  doi: 10.1111/2041-210X.12931
   pdf: ../files/papers/biphasic-framework-wilson.pdf
 
 - year: 2018
@@ -298,7 +298,7 @@
   authors: "Matthias BG, Ahrens RNM, Allen MS, Tuten T, Siders ZA, **Wilson KL**"
   journal: "Fisheries Research 198: 209–219"
   topics: [theory]
-  doi: https://doi.org/10.1016/j.fishres.2017.08.018
+  doi: 10.1016/j.fishres.2017.08.018
   pdf: ../files/papers/fish-growth-black-crappie-matthias.pdf
 
 # ============================ 2017 ============================
@@ -308,7 +308,7 @@
   authors: "Boucek R, Barrientos C, Bush M, Gandy D, **Wilson KL**, Young J"
   journal: "Environmental Biology of Fishes 10: 1181–1192"
   topics: [freshwater]
-  doi: https://doi.org/10.1007/s10641-017-0635-9
+  doi: 10.1007/s10641-017-0635-9
   pdf: ../files/papers/trophic-state-bass-condition-boucek.pdf
 
 # ============================ 2016 ============================
@@ -318,7 +318,7 @@
   authors: "Mee JA, Post JR, Ward HGM, **Wilson KL**, Newton E, Cantin A"
   journal: "Ecological Applications 26: 1693–1707"
   topics: [freshwater, people]
-  doi: https://doi.org/10.1890/15-0879.1
+  doi: 10.1890/15-0879.1
   pdf: ../files/papers/SES-experimental-stocking-mee.pdf
 
 - year: 2016
@@ -326,7 +326,7 @@
   authors: "Ward HGM, Allen MS, Camp EV, Cole NW, Hunt LM, Matthias B, Post JR, **Wilson KL**, Arlinghaus R"
   journal: "Fisheries 41: 524–535"
   topics: [people, theory]
-  doi: https://doi.org/10.1080/03632415.2016.1207632
+  doi: 10.1080/03632415.2016.1207632
   pdf: ../files/papers/social-ecological-feedbacks-ward.pdf
 
 - year: 2016
@@ -334,7 +334,7 @@
   authors: "**Wilson KL**, Cantin A, Ward HGM, Newton ER, Mee JA, Varkey DA, Parkinson EA, Post JR"
   journal: "Ecological Applications 26: 1086–1097"
   topics: [freshwater, people, theory]
-  doi: https://doi.org/10.1890/14-1771
+  doi: 10.1890/14-1771
   pdf: ../files/papers/size-numbers tradeoff-wilson.pdf
 
 # ============================ 2015 ============================
@@ -344,7 +344,7 @@
   authors: "**Wilson KL**, Matthias BG, Barbour AB, Ahrens RNM, Tuten T, Allen MS"
   journal: "North American Journal of Fisheries Management 35: 1121–1131"
   topics: [methods, theory]
-  doi: https://doi.org/10.1080/02755947.2015.1079573
+  doi: 10.1080/02755947.2015.1079573
   pdf: ../files/papers/combining-gears-wilson.pdf
 
 - year: 2015
@@ -352,7 +352,7 @@
   authors: "**Wilson KL**, Allen MS, Ahrens RNM, Netherland MD"
   journal: "Environmental Biology of Fishes 98: 1525–1539"
   topics: [freshwater]
-  doi: https://doi.org/10.1007/s10641-015-0379-3
+  doi: 10.1007/s10641-015-0379-3
   pdf: ../files/papers/nonlinear-habitat-selection-wilson.pdf
 
 - year: 2015
@@ -360,7 +360,7 @@
   authors: "Carlson AK, Dunmall KM, Boucek RE, Cole NW, Kerns JA, Krogman RM, Lloyd MC, Nguyen VM, Wendt TR, White SL, **Wilson KL**"
   journal: "Fisheries 40: 196–197"
   topics: [people]
-  doi: https://doi.org/10.1080/03632415.2015.1025952
+  doi: 10.1080/03632415.2015.1025952
   pdf: ../files/papers/how-to-fisheries-carlson.pdf
 
 # ============================ 2014 ============================
@@ -370,7 +370,7 @@
   authors: "**Wilson KL**, Barbour AB"
   journal: "Nature 512: 226 (short fiction)"
   topics: [people, fiction]
-  doi: https://doi.org/10.1038/512226a
+  doi: 10.1038/512226a
   pdf: ../files/papers/death-of-immortality-wilson.pdf
 
 - year: 2014
@@ -378,7 +378,7 @@
   authors: "**Wilson KL**, Allen MS, Ahrens RNM, Netherland MD"
   journal: "Marine and Freshwater Research 66: 10–22"
   topics: [freshwater, methods]
-  doi: https://doi.org/10.1071/MF13230
+  doi: 10.1071/MF13230
   pdf: ../files/papers/underwater-video-use-wilson.pdf
 
 - year: 2014
@@ -386,5 +386,5 @@
   authors: "Rogers MW, Barbour AB, **Wilson KL**"
   journal: "Fisheries Research 151: 130–135"
   topics: [freshwater, methods]
-  doi: https://doi.org/10.1016/j.fishres.2013.10.020
+  doi: 10.1016/j.fishres.2013.10.020
   pdf: ../files/papers/post-release-mortality-rogers.pdf

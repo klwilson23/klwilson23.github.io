@@ -24,7 +24,8 @@ listing:
       <a href="https://doi.org/10.1139/cjfas-2025-0023"><img src="covers/cjfas.jpg" alt="Canadian Journal of Fisheries and Aquatic Sciences, September 2025">
       <a href="https://doi.org/10.1002/eap.2898"><img src="covers/ecological-applications.jpg" alt="Ecological Applications, September 2023">
       <a href="https://doi.org/10.1111/faf.12778"><img src="covers/fish-and-fisheries.jpg" alt="Fish and Fisheries, November 2023">
-      <a href="https://doi.org/10.1016/j.fishres.2024.107102"><img src="covers/fisheries-research.jpg" alt="Fisheries Research, October 2024">
+      <!-- <a href="https://doi.org/10.1016/j.fishres.2024.107102"><img src="covers/fisheries-research.jpg" alt="Fisheries Research, October 2024"> -->
+      <a href="https://onlinelibrary.wiley.com/doi/10.1111/ele.70486"><img src="covers/ecology-letters.jpg" alt="Ecology Letters, November 2026">
       <a href="https://doi.org/10.1111/gcb.15895"><img src="covers/global-change-biology.jpg" alt="Global Change Biology, January 2022"></a>
     </div>
   </div>

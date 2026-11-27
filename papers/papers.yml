@@ -23,8 +23,8 @@
 - year: 2026
   title: "Groundfish with diverse life histories increase in size and abundance with proximity to spatial protections"
   authors: "**Wilson KL**, Frid A, Anderson SC"
-  journal: "Ecology Letters (in review)"
-  topics: [groundfish, policy]
+  journal: "Ecology Letters"
+  topics: [groundfish, policy, theory]
   doi: 10.1111/ele.70486
   pdf: ../files/papers/rockfish-rca-wilson.pdf
 
@@ -47,7 +47,7 @@
 - year: 2026
   title: "From reflection to action: twenty years of Canada's Wild Salmon Policy"
   authors: "Price MHH, Adams MS, Braun DC, Cleveland MC, Connors K, Dennert AM, Hill A, Holt CA, Hunt BPV, Hwang J, Irvine JR, Knox G, Lerner JE, MacDuffee M, McLaskey AK, Peacock SJ, Pestal G, Porter M, Rosenberger A, Sainsbury NC, Saunders M, Sloat MR, Whitney CK, **Wilson KL**, Wong J, Wor C, Yehle K, Connors BM"
-  journal: "Canadian Journal of Fisheries and Aquatic Sciences (accepted)"
+  journal: "Canadian Journal of Fisheries and Aquatic Sciences"
   topics: [salmon, people]
   doi: 10.1139/cjfas-2026-0272
   pdf: ../files/papers/wild-salmon-policy-reflections-price.pdf
@@ -83,7 +83,7 @@
   title: "A safe operating space for salmon watersheds under rapid climate change"
   authors: "Moore JW, Ulaski ME, **Wilson KL**, Martin TG, Kuiper SD, Peacock S, Braun D, Naman S, Pitman KJ, Reid A, Rosenfeld J, Sainsbury N, Wilson SM, Zdasiuik B"
   journal: "Fish and Fisheries 26: 1213–1228"
-  topics: [salmon, people]
+  topics: [salmon, people, freshwater]
   open_access: true
   doi: 10.1111/faf.70027
   pdf: ../files/papers/sos-salmon-watersheds-moore.pdf
@@ -102,7 +102,7 @@
   authors: "Ulaski ME, Moore JW, Carlson D, Taddei KF, Kriese K, Griggs J, Murray C, Adams MS, **Wilson KL**, Reid A, Sainsbury N, Cannon S, Griggs E, Martin T"
   journal: "FACETS 10: 1–25"
   open_access: true
-  topics: [salmon, people]
+  topics: [salmon, people, freshwater]
   doi: 10.1139/facets-2024-0348
   pdf: ../files/papers/cumulate-effects-ulaski.pdf
 

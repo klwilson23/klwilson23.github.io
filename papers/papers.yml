@@ -23,7 +23,7 @@
 - year: 2026
   title: "Groundfish with diverse life histories increase in size and abundance with proximity to spatial protections"
   authors: "**Wilson KL**, Frid A, Anderson SC"
-  journal: "Ecology Letters"
+  journal: "Ecology Letters 11: e70486"
   topics: [groundfish, policy, theory]
   doi: 10.1111/ele.70486
   pdf: ../files/papers/rockfish-rca-wilson.pdf
@@ -47,7 +47,7 @@
 - year: 2026
   title: "From reflection to action: twenty years of Canada's Wild Salmon Policy"
   authors: "Price MHH, Adams MS, Braun DC, Cleveland MC, Connors K, Dennert AM, Hill A, Holt CA, Hunt BPV, Hwang J, Irvine JR, Knox G, Lerner JE, MacDuffee M, McLaskey AK, Peacock SJ, Pestal G, Porter M, Rosenberger A, Sainsbury NC, Saunders M, Sloat MR, Whitney CK, **Wilson KL**, Wong J, Wor C, Yehle K, Connors BM"
-  journal: "Canadian Journal of Fisheries and Aquatic Sciences"
+  journal: "Canadian Journal of Fisheries and Aquatic Sciences 83: 1-7"
   topics: [salmon, people]
   doi: 10.1139/cjfas-2026-0272
   pdf: ../files/papers/wild-salmon-policy-reflections-price.pdf
@@ -55,11 +55,11 @@
 - year: 2026
   title: "What does priority mean in a context of decreasing abundance? Upholding Nuxalk salmon rights"
   authors: "Beveridge R, Gavenus E, **Wilson KL**, Steel J, Atlas W, Satterfield T"
-  journal: "FACETS (accepted)"
+  journal: "FACETS 11: 1-20"
   open_access: true
   topics: [salmon, people]
-  # doi:
-  # pdf: ../files/papers/beveridge-2026-nuxalk-salmon-rights.pdf
+  doi: 10.1139/facets-2025-0427
+  pdf: ../files/papers/Nuxalk-salmon-access-beveridge.pdf
 
 - year: 2026
   title: "Weaving Indigenous and Western knowledge systems across a continuum of knowledge and decision making spaces"

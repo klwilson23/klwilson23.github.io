@@ -27,6 +27,7 @@
   topics: [groundfish, policy, theory]
   doi: 10.1111/ele.70486
   pdf: ../files/papers/rockfish-rca-wilson.pdf
+  open_access: true
 
 - year: 2026
   title: "Recruitment as an emergent property of ecological and evolutionary processes: implications for compensation and harvest management of fish"
@@ -51,6 +52,7 @@
   topics: [salmon, people]
   doi: 10.1139/cjfas-2026-0272
   pdf: ../files/papers/wild-salmon-policy-reflections-price.pdf
+  open_access: true
 
 - year: 2026
   title: "What does priority mean in a context of decreasing abundance? Upholding Nuxalk salmon rights"
@@ -68,6 +70,7 @@
   topics: [people]
   doi: 10.1016/j.cosust.2026.101644
   pdf: ../files/papers/weaving-knowledge-decision-making-ban.pdf
+  open_access: true
 
 # ============================ 2025 ============================
 
@@ -161,6 +164,7 @@
   topics: [salmon]
   doi: 10.1139/cjfas-2022-0013
   pdf: ../files/papers/central-coast-chum-atlas.pdf
+  open_access: true
 
 - year: 2022
   title: "Matching of resource use and investment according to waterbody size in recreational fisheries"
@@ -213,6 +217,7 @@
   topics: [salmon]
   doi: 10.1016/j.pocean.2021.102533
   pdf: ../files/papers/phenological-mismatch-steelhead-wilson.pdf
+  open_access: true
 
 - year: 2021
   title: "Mixed-stock fishing methods and low salmon returns intensify barriers and costs to access for Indigenous fishers"

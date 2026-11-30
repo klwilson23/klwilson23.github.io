@@ -1,0 +1,19 @@
+---
+title: "The Tyee covers recent paper on marine spatial protections"
+description: "The Tyee wrote an article covering our recent paper on Rockfish Conservation Letters published in Ecology Letters."
+date: 2026-11-29
+categories: [media, scicomm]
+image: ../../../assets/images/quillback-rca.jpg
+---
+
+::: {.wrap .prose style="padding-bottom:6rem"}
+
+Michelle Gamage, journalist with [The Tyee](https://thetyee.ca/News/2026/11/18/BC-Rockfish-Conservation-Areas-Huge-Success/), covered our recent article in ***Ecology Letters*** that overviewed how grounfish species, including long-lived rockfishes, are responding to spatial protections of Rockfish Conservation Areas throughout the Central Coast of British Columbia. 
+
+![A yelloweye rockfish, observed during a dive survey on the Central Coast. Photo by Tristan Blaine.](../../../assets/images/yelloweye-rca.jpg)
+
+
+Michelle interviewed lab collaborator, Alejandro Frid, and myself in her story.
+
+![A quillback rockfish, photographed during a dive survey on the Central Coast. Photo by Tristan Blaine.](../../../assets/images/quillback-rca.jpg)
+:::

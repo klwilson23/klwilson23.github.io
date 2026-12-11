@@ -44,3 +44,5 @@ jobs:
       name: github-pages
     steps:
       - uses: actions/deploy-pages@v5
+        with:
+          timeout: 1800000

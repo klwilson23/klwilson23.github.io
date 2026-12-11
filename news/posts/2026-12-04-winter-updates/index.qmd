@@ -1,0 +1,16 @@
+---
+title: "End of term updates: dinner and posters"
+description: "Lab dinner and poster presentations."
+date: 2026-12-04
+categories: [people]
+---
+
+::: {.wrap .prose style="padding-bottom:6rem"}
+
+The lab hosted a dinner with our collaborator, Dr. Megan Adams, to celebrate fall accomplishments and arrive of winter holiday break.
+![The lab gets together for dinner.](../../../assets/images/lab-dinner.jpg)
+
+As well, Emma G. and Marie presented their research projects in Dr. Brett van Poortens class on simulation modelling. Great job!
+
+![Marie presenting her poster presentation to Brett and REM more broadly.](../../../assets/images/marie-poster.jpg)
+:::

@@ -7,6 +7,10 @@ categories: [people]
 
 ::: {.wrap .prose style="padding-bottom:6rem"}
 
-The lab welcomes Marie Vivet (REM MRM, thesis), Connor McLeod (REM MRM, planning), Emma Graham (REM MRM, thesis), and Arianne Nickels (BISC MSc, thesis).
+The lab welcomes Marie Vivet (REM MRM, thesis), Connor McLeod (REM MRM, planning), Emma Graham (REM MRM, thesis), and Arianne Nickels (BISC MSc, thesis). We were able to spend some time on Galiano Island with other incoming graduate students to REM.
+
+![Incoming REM graduate students (including Emma) and REM faculty building beaver dam analogues to improve instream flows and water retention in drought-prone watersheds](../../../assets/images/new-students-galiano-2.jpg)
+
+![Incoming REM graduate students (including Connor) and REM faculty visiting Galiano Conservancy to learn about ongoing restoration activities on the island.](../../../assets/images/new-students-galiano-1.jpg)
 
 :::

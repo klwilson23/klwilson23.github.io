@@ -3,6 +3,7 @@ title: "End of term updates: dinner and posters"
 description: "Lab dinner and poster presentations."
 date: 2026-12-04
 categories: [people]
+image: ../../../assets/images/lab-dinner.jpg
 ---
 
 ::: {.wrap .prose style="padding-bottom:6rem"}

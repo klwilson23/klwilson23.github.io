@@ -38,12 +38,12 @@
   # pdf: ../files/papers/post-2026-recruitment-emergent-property.pdf
 
 - year: 2026
-  title: "Prioritizing coho conservation and First Nation's fisheries access through Haíłzaqv monitoring"
+  title: "Prioritizing coho salmon conservation through Haíłzaqv monitoring"
   authors: "Steel J, Johnson S, Atlas W, Reid M, Housty W, Adams M, **Wilson KL**, Whitney C, Peel Z, Peel K, Kern D, Ban NC"
-  journal: "North American Journal of Fisheries Management (accepted)"
+  journal: "North American Journal of Fisheries Management, vqag097
   topics: [salmon, people]
-  # doi:
-  # pdf: ../files/papers/steel-2026-haizaqv-coho-monitoring.pdf
+  doi: 10.1093/najfmt/vqag097
+  pdf: ../files/papers/heiltsuk-coho-catch-steel.pdf
 
 - year: 2026
   title: "From reflection to action: twenty years of Canada's Wild Salmon Policy"
